@@ -1,11 +1,9 @@
-<?xml version="1.0" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN"
- "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
-<svg version="1.0" xmlns="http://www.w3.org/2000/svg"
- width="900.000000pt" height="900.000000pt" viewBox="0 0 900.000000 900.000000"
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.2" baseProfile="tiny-ps" xmlns="http://www.w3.org/2000/svg"
+ width="900" height="900" viewBox="0 0 900 900"
  preserveAspectRatio="xMidYMid meet">
-
-<g transform="translate(0.000000,900.000000) scale(0.100000,-0.100000)"
+<title>Malaka Books</title>
+<g transform="translate(0,900) scale(0.1,-0.1)"
 fill="#123752" stroke="none">
 <path d="M0 4500 l0 -4500 4500 0 4500 0 0 4500 0 4500 -4500 0 -4500 0 0
 -4500z m4065 991 c142 -35 268 -102 363 -194 l52 -51 0 -403 c0 -222 -2 -403
